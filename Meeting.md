@@ -9,3 +9,9 @@ Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 3:30PM
 End Time: 5:30PM
 Description: In this meeting, the group made extensive progress on the SRS Template.
+
+Meeting Date: 9/8/23
+Members at Meeting: Steven, Robert, Hayden, Kennedi
+Start Time: 6:00 PM
+End Time: 
+Description: Today we went through finalizing the SRS document.
