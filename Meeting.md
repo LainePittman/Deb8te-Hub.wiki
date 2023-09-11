@@ -13,5 +13,5 @@ Description: In this meeting, the group made extensive progress on the SRS Templ
 Meeting Date: 9/8/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 6:00 PM
-End Time: 
+End Time: 7:00 PM
 Description: Today we went through finalizing the SRS document.
