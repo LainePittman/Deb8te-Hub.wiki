@@ -8,20 +8,20 @@ User Story 1: User Login
 User Story 2: User Homepage
 ---------------------------
 
-* story_id = 
-* title =
-* details =
+* story_id = u_home
+* title = User Homepage
+* details = 
 
 User Story 3: User Friends/Friend Requests
 ------------------------------------------
 
-* story_id = 
-* title =
+* story_id = u_friend
+* title = User Friends & Requests
 * details =
 
 User Story 4: User Post/Edit Abilities
 --------------------------------------
 
-* story_id = 
-* title =
+* story_id = u_post
+* title = User Post & Edit
 * details =
