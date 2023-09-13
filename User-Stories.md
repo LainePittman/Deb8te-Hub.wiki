@@ -1,9 +1,9 @@
 User Story 1: User Login
 ------------------------
 
-story_id = u_log;
-title = User Login;
-details = As a user, I desire to be able to to enter my credentials for login, request email/password reset, and process my login attempt;
+* story_id = u_log
+* title = User Login
+* details = As a user, I desire to be able to to enter my credentials for login, request email/password reset, and process my login attempt
 
 User Story 2: User Homepage
 ---------------------------
