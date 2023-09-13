@@ -3,25 +3,25 @@ User Story 1: User Login
 
 * story_id = u_log
 * title = User Login
-* details = As a user, I desire to be able to to enter my credentials for login, request email/password reset, and process my login attempt
+* details = As a user, I desire to be able to enter my credentials for login, request email/password reset, and process my login attempt for sign in
 
 User Story 2: User Homepage
 ---------------------------
 
-story_id = 
-title =
-details =
+* story_id = 
+* title =
+* details =
 
 User Story 3: User Friends/Friend Requests
 ------------------------------------------
 
-story_id = 
-title =
-details =
+* story_id = 
+* title =
+* details =
 
 User Story 4: User Post/Edit Abilities
 --------------------------------------
 
-story_id = 
-title =
-details =
+* story_id = 
+* title =
+* details =
