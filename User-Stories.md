@@ -10,7 +10,7 @@ User Story 2: User Homepage
 
 * story_id = u_home
 * title = User Homepage
-* details = As a user, I would like to be able to 
+* details = As a user, I would like to be able to view my own timeline that contains all of my posts, as well as be shown posts from other users that I like.
 
 User Story 3: User Friends/Friend Requests
 ------------------------------------------
