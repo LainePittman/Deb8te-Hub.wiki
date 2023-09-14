@@ -3,15 +3,21 @@ Members at Meeting: Steven, Robert, Kennedi
 Start Time: 3:30PM
 End Time: 4:20PM
 Description: This meeting consisted of working on the SRS Template and the GitHub description for Sprint 1. 
-
+-------------------------------------------------------------------------------
 Meeting Date: 8/30/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 3:30PM
 End Time: 5:30PM
 Description: In this meeting, the group made extensive progress on the SRS Template.
-
+-------------------------------------------------------------------------------
 Meeting Date: 9/8/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 6:00 PM
 End Time: 7:00 PM
 Description: Today we went through finalizing the SRS document.
+------------------------------------------------------
+Meeting Date: 9/13/23
+Members at Meeting: Steven, Robert, Hayden, Kennedi
+Start Time: 7:00 PM
+End Time: 8:00 PM
+Description: Final details on SRS document
