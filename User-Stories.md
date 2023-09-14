@@ -10,7 +10,7 @@ User Story 2: User Homepage
 
 * story_id = u_home
 * title = User Homepage
-* details = 
+* details = As a user, I would like to be able to 
 
 User Story 3: User Friends/Friend Requests
 ------------------------------------------
@@ -25,3 +25,9 @@ User Story 4: User Post/Edit Abilities
 * story_id = u_post
 * title = User Post & Edit
 * details =
+
+User Story 5: Commenting
+-------------------------------------
+* story id = u_com
+* title = Commenting
+* details = 
