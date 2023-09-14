@@ -24,10 +24,10 @@ User Story 4: User Post/Edit Abilities
 
 * story_id = u_post
 * title = User Post & Edit
-* details =
+* details = 
 
 User Story 5: Commenting
 -------------------------------------
 * story id = u_com
 * title = Commenting
-* details = 
+* details = As a user, I wish to be able to leave comments on friends' posts and receive comments by friends on posts
