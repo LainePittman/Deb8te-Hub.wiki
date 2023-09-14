@@ -21,3 +21,4 @@ Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 7:00 PM
 End Time: 8:00 PM
 Description: Final details on SRS document
+---------------------------------------------------
