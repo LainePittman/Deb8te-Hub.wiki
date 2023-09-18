@@ -27,3 +27,4 @@ Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 3:30 PM
 End Time: 4:30 PM
 Description: Worked on setting up Django framework, as well at creating user story diagrams, and UML charts.
+--------------------------------------------------------------------------------------------------------------
