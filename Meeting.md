@@ -25,5 +25,5 @@ Description: Final details on SRS document
 Meeting Date: 9/13/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 3:30 PM
-End Time: 
-Description: 
+End Time: 4:30 PM
+Description: Worked on setting up Django framework, as well at creating user story diagrams, and UML charts.
