@@ -31,5 +31,5 @@ Description: Worked on setting up Django framework, as well at creating user sto
 Meeting Date: 9/22/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 7:47 PM
-End Time: 
+End Time: 9:00 PM
 Description: Modeling Django framework, working on user stories, completed class diagrams, working on state diagram.
