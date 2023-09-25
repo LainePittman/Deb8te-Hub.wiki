@@ -33,3 +33,9 @@ Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 7:47 PM
 End Time: 9:00 PM
 Description: Modeling Django framework, working on user stories, completed class diagrams, working on state diagram.
+-------------------------------------------------------------------------------------------------------------------
+Meeting Date: 9/25/23
+Members at Meeting: Steven, Hayden, Kennedi (Robert is out with Covid) 
+Start Time: 3:30 PM
+End Time: 4:20
+Description: Learning Django, Working on Sequence Diagram
