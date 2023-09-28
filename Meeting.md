@@ -39,3 +39,10 @@ Members at Meeting: Steven, Hayden, Kennedi (Robert is out with Covid)
 Start Time: 3:30 PM
 End Time: 4:20
 Description: Learning Django, Working on Sequence Diagram
+-------------------------------------------------------------------
+Meeting Date: 9/28/23
+Members at Meeting: Steven, Robert, Kennedi
+Start Time: 3:30 PM
+End Time:
+Description:
+-----------------------------------------------------------------------
