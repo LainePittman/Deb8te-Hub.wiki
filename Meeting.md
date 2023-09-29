@@ -43,6 +43,5 @@ Description: Learning Django, Working on Sequence Diagram
 Meeting Date: 9/28/23
 Members at Meeting: Steven, Robert, Kennedi
 Start Time: 3:30 PM
-End Time:
-Description:
------------------------------------------------------------------------
+End Time: 4:45 PM
+Description: Steven continued work on the Django project while Robert and Kennedi began finishing up the diagrams.
