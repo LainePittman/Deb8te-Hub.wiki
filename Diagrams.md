@@ -8,7 +8,7 @@
 
 # State Diagram: 
 
-https://cdn.discordapp.com/attachments/1158507083113693194/1158507507019432127/image.png?ex=651c7fb1&is=651b2e31&hm=82cf3d8a2937ee8ce1ebb2484c4c58e346b4ec381dd6cf48ea4e48ef74af1d8b&
+![](https://media.discordapp.net/attachments/1158507083113693194/1158507507019432127/image.png?ex=651c7fb1&is=651b2e31&hm=82cf3d8a2937ee8ce1ebb2484c4c58e346b4ec381dd6cf48ea4e48ef74af1d8b&=&width=733&height=662)
 
 # Class Diagram:
 
