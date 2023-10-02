@@ -46,3 +46,8 @@ Start Time: 3:30 PM
 End Time: 4:45 PM
 Description: Steven continued work on the Django project while Robert and Kennedi began finishing up the diagrams.
 ---------------------------------------------------------------------------------------------------------------------
+Meeting Date: 10/2/23
+Members at Meeting: Steven, Robert, Kennedi, Hayden
+Start Time: 3:30 PM
+End Time: 
+Description: Finishing all of the diagrams and continuing work on the website framework.
