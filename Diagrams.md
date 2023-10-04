@@ -9,7 +9,7 @@
 # State Diagram: 
 ![image](https://github.com/LainePittman/Deb8te-Hub/assets/142843923/4e69021b-2616-4150-a5ff-c2720e096b94)
 
-# Class Diagram:
+# UML Class Diagram:
 
 ![](https://cdn.discordapp.com/attachments/1158507083113693194/1158507618856345634/image.png?ex=651c7fcc&is=651b2e4c&hm=e0ed735da618957e01cd32f10f577ecfa8228730e27be232449d9e5f205ba48b&)
 
