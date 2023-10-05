@@ -16,3 +16,7 @@
 # Architecture Diagram
 
 ![Robert_Mercier_-_Deb8te_Hub_-_Architecture_Diagram drawio_page-0001](https://github.com/LainePittman/Deb8te-Hub/assets/142843923/db2d065b-3792-4422-b4f4-05d444f6f508)
+
+# Component Diagram
+
+![](https://cdn.discordapp.com/attachments/1158507083113693194/1159337188715135026/Robert_Mercier_-_Deb8te_Hub_-_Component_Diagram.jpg?ex=6530a7e5&is=651e32e5&hm=633ef0a7d808920c23169787b6fae199116e136ac0f012028b52e361009e763a&)
