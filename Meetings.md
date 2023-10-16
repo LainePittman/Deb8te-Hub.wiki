@@ -51,3 +51,9 @@ Members at Meeting: Steven, Robert, Kennedi, Hayden
 Start Time: 3:30 PM
 End Time: 
 Description: Finishing all of the diagrams and continuing work on the website framework.
+------------------------------------------------------------------------------------------------------------------------
+Meeting Date: 10/16/23
+Members at Meeting: Steven, Robert, Kennedi, Hayden
+Start Time: 3:30 PM
+End Time: 4:45 PM
+Description: All members will now be working on creating the application itself.
