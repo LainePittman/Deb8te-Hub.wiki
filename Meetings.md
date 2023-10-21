@@ -16,6 +16,11 @@ Start Time: 6:00 PM
 End Time: 7:00 PM
 Description: Today we went through finalizing the SRS document.
 ------------------------------------------------------
+Meeting Date: 10/21/23
+Members At Meeting: Steven, Robert, Hayden
+Start Time: 4:00 PM
+End Time:
+Description: 
 Meeting Date: 9/13/23
 Members at Meeting: Steven, Robert, Hayden, Kennedi
 Start Time: 7:00 PM
