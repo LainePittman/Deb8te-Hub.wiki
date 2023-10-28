@@ -68,3 +68,9 @@ Members at Meeting: All Members were accounted for.
 Start Time: 3:30 PM
 End Time::30 PM
 Description: Most of us have been working on the Django project. 
+---------------------------------------------------------------------------------------
+Meeting Date: 10/28/23
+Members at Meeting: Steven, Robert, Kennedi
+Start Time: 4:30 PM
+End Time: 5:45 PM
+Description: Almost have a working database
