@@ -74,3 +74,9 @@ Members at Meeting: Steven, Robert, Kennedi
 Start Time: 4:30 PM
 End Time: 5:45 PM
 Description: Almost have a working database
+-------------------------------------------------------------------------------------
+Meeting Date: 10/30/23
+Members at Meeting: Steven, Robert, Kennedi, Hayden
+Start Time: 3:30 PM
+End Time: 4:45 PM
+Description: Divided up what everyone should work on.
