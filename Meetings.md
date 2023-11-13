@@ -80,3 +80,9 @@ Members at Meeting: Steven, Robert, Kennedi, Hayden
 Start Time: 3:30 PM
 End Time: 4:45 PM
 Description: Divided up what everyone should work on.
+----------------------------------------------------------
+Meeting Date: 11/13/23
+Members at Meeting: Steven, Kennedi
+Start Time: 3:30
+End Time: 
+Description: Search feature has been fully completed
